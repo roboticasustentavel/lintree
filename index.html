@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Robótica Sustentável</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #20731d, #05a61d);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      padding: 25px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    /* Logo */
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #f2d16d;
+      margin-bottom: 15px;
+      box-shadow: 0 0 25px rgba(242, 209, 109, 0.5);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* Nome */
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    /* Descrição */
+    .description {
+      font-size: 14px;
+      margin-bottom: 25px;
+      line-height: 1.5;
+      opacity: 0.95;
+    }
+
+    /* Botões */
+    .links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #ffffff;
+      background: rgba(255,255,255,0.08);
+      border: 5px solid rgba(255,255,255,0.2);
+      border-radius: 30px;
+      padding: 14px;
+      margin: 12px 0;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Glow animado */
+    .links a::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(242,209,109,0.4), transparent);
+      top: 0;
+      left: -100%;
+      transition: 0.5s;
+    }
+
+    .links a:hover::before {
+      left: 100%;
+    }
+
+    .links a:hover {
+      transform: translateY(-4px) scale(1.02);
+      background: linear-gradient(135deg, #05a61d, #20731d);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* Botão WhatsApp destaque */
+    .whatsapp {
+      background: linear-gradient(135deg, #05a61d, #20731d) !important;
+      border: 2px solid #f2d16d !important;
+      font-weight: 600;
+      box-shadow: 0 0 20px rgba(5,166,29,0.6);
+    }
+
+    .whatsapp:hover {
+      background: linear-gradient(135deg, #20731d, #05a61d) !important;
+      box-shadow: 0 0 30px rgba(242,209,109,0.8);
+    }
+
+    /* Footer */
+    .footer {
+        background-color: #2d972a;
+    border-radius: 10px;
+      margin-top: 25px;
+      font-size: 13px;
+    }
+
+    .footer a {
+    
+      color: #fffffe;
+      text-decoration: none;
+      display: block;
+      margin-top: 5px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Animações */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Logo -->
+    <img class="logo"
+      src="logo.png"
+      alt="Instituto Robótica Sustentável">
+
+    <!-- Nome -->
+    <h1>Instituto Robótica Sustentável</h1>
+
+    <!-- Descrição -->
+    <p class="description">
+      Educação tecnológica com impacto sustentável. Transformamos vidas por meio da robótica,
+      inovação e consciência ambiental.
+    </p>
+
+    <!-- Links -->
+    <div class="links">
+
+      <a href="https://www.youtube.com/roboticasustentavel" target="_blank">
+        <i class="fab fa-youtube"></i> YouTube
+      </a>
+
+      <a href="https://www.tiktok.com/@roboticasustentavel" target="_blank">
+        <i class="fab fa-tiktok"></i> TikTok
+      </a>
+
+      <a href="https://www.linkedin.com/company/rob%C3%B3tica-sustent%C3%A1vel/" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+
+      <!-- WhatsApp destaque -->
+      <a href="https://wa.me/558596424106" target="_blank" class="whatsapp">
+        <i class="fab fa-whatsapp"></i> Fale no WhatsApp
+      </a>
+
+    </div>
+
+    <!-- Contato -->
+    <div class="footer">
+      <p>Contato:</p>
+      <a href="mailto:andre.cardoso@roboticasustentavel.org.br">
+        andre.cardoso@roboticasustentavel.org.br
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
